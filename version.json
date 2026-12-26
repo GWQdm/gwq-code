@@ -2,12 +2,18 @@
   "name": "GWQ Code",
   "version": "1.0.1",
   "date": "2026-12-26",
-  "notes": "检查更新改为真实联网比对版本清单；修正输出面板路径显示与最近文件重复。",
+  "notes": "检查更新改为真实联网比对版本清单（jsDelivr 主线路 + gcore / ghproxy / raw 兜底）；修正输出面板路径显示与最近文件重复登记。",
   "page": "https://4kn1bh9hmb0jr.doubao.link/app/app_17mr5c7gwdd",
   "repo": "https://github.com/GWQdm/gwq-code",
   "downloads": {
-    "windows": "https://4kn1bh9hmb0jr.doubao.link/app/app_17mr5c7gwdd#dl",
-    "linux": "https://4kn1bh9hmb0jr.doubao.link/app/app_17mr5c7gwdd#dl",
-    "android": "https://4kn1bh9hmb0jr.doubao.link/app/app_17mr5c7gwdd#dl"
+    "windows": "https://4kn1bh9hmb0jr.doubao.link/app/app_17mr5c7gwdd#s08",
+    "linux": "https://4kn1bh9hmb0jr.doubao.link/app/app_17mr5c7gwdd#s08",
+    "android": "https://aka.doubaocdn.com/s/EVuBj3Ym7I"
+  },
+  "files": {
+    "windows": { "name": "GWQCode-1.0.1-Setup.exe", "size": 72174189, "sha256": "f0ed71bc6e47f829c50fbb889234c2c6926f3e5bdd6594c3a96c004d46841634" },
+    "linux_deb": { "name": "GWQCode-1.0.1-amd64.deb", "size": 76313240, "sha256": "da8cfd643d52b9514ba37dfb5611d84caaa9fd1a0e64f3fbbd512d03cb5a3578" },
+    "linux_tar": { "name": "GWQCode-1.0.1-linux-x64.tar.xz", "size": 76340624, "sha256": "e10f7ce311ed476effb52485e0b18d9c9e34d4e832023cd823a80de4115c5235" },
+    "android": { "name": "GWQCode-1.0.1.apk", "size": 224206, "sha256": "cc4509fd6c87b2f7c988c4e6f452ca9f92d816c4d1541fa22d72d1b8577c86ef", "url": "https://aka.doubaocdn.com/s/EVuBj3Ym7I" }
   }
 }
