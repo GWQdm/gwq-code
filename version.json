@@ -1,0 +1,13 @@
+{
+  "name": "GWQ Code",
+  "version": "1.0.1",
+  "date": "2026-12-26",
+  "notes": "检查更新改为真实联网比对版本清单；修正输出面板路径显示与最近文件重复。",
+  "page": "https://4kn1bh9hmb0jr.doubao.link/app/app_17mr5c7gwdd",
+  "repo": "https://github.com/GWQdm/gwq-code",
+  "downloads": {
+    "windows": "https://4kn1bh9hmb0jr.doubao.link/app/app_17mr5c7gwdd#dl",
+    "linux": "https://4kn1bh9hmb0jr.doubao.link/app/app_17mr5c7gwdd#dl",
+    "android": "https://4kn1bh9hmb0jr.doubao.link/app/app_17mr5c7gwdd#dl"
+  }
+}
