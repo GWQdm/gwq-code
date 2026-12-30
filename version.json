@@ -1,19 +1,19 @@
 {
   "name": "GWQ Code",
-  "version": "1.0.1",
-  "date": "2026-12-26",
-  "notes": "检查更新改为真实联网比对版本清单（jsDelivr 主线路 + gcore / ghproxy / raw 兜底）；修正输出面板路径显示与最近文件重复登记。下载改为对象存储直链：点按钮即开始保存，不跳中间页、不走图片转码层。",
+  "version": "1.0.2",
+  "date": "2026-12-30",
+  "notes": "安装后出现在系统「打开方式」与右键菜单：Windows 登记 40 种扩展名、Capabilities 默认应用候选与所有文件右键项；Linux desktop 扩充 MIME 并为 tar 版提供 install-desktop.sh；Android 支持 VIEW/SEND 打开与分享。修复带文件启动时会话恢复抢占激活标签的问题，已运行实例通过单实例转交文件。",
   "page": "https://4kn1bh9hmb0jr.doubao.link/app/app_17mr5c7gwdd",
   "repo": "https://github.com/GWQdm/gwq-code",
   "downloads": {
     "windows": "https://4kn1bh9hmb0jr.doubao.link/app/app_17mr5c7gwdd#s08",
     "linux": "https://4kn1bh9hmb0jr.doubao.link/app/app_17mr5c7gwdd#s08",
-    "android": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ROrEbbQExo4GD4xDy5wcFBgknfe"
+    "android": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ARpjbZdFCoZIV9xMDXocU5R5nff"
   },
   "files": {
-    "windows": { "name": "GWQCode-1.0.1-Setup.exe", "size": 72174189, "sha256": "f0ed71bc6e47f829c50fbb889234c2c6926f3e5bdd6594c3a96c004d46841634" },
-    "linux_deb": { "name": "GWQCode-1.0.1-amd64.deb", "size": 76313240, "sha256": "da8cfd643d52b9514ba37dfb5611d84caaa9fd1a0e64f3fbbd512d03cb5a3578" },
-    "linux_tar": { "name": "GWQCode-1.0.1-linux-x64.tar.xz", "size": 76340624, "sha256": "e10f7ce311ed476effb52485e0b18d9c9e34d4e832023cd823a80de4115c5235" },
-    "android": { "name": "GWQCode-1.0.1.apk", "size": 224206, "sha256": "cc4509fd6c87b2f7c988c4e6f452ca9f92d816c4d1541fa22d72d1b8577c86ef", "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ROrEbbQExo4GD4xDy5wcFBgknfe" }
+    "windows": { "name": "GWQCode-1.0.2-Setup.exe", "size": 72177912, "sha256": "44e40767b109c1f96316c7d643781de16936c386116e3a3a5f6e93080a7bc781" },
+    "linux_deb": { "name": "GWQCode-1.0.2-amd64.deb", "size": 76338176, "sha256": "05ace3ece671c8b98f7b3de6144956475de0924e78500fa665266814f2bd56e4" },
+    "linux_tar": { "name": "GWQCode-1.0.2-linux-x64.tar.xz", "size": 76279916, "sha256": "1640bbe71eba1ce3aabe0d14207eae06795446beee788c907c12577e38703589" },
+    "android": { "name": "GWQCode-1.0.2.apk", "size": 228302, "sha256": "33c6ce0db072c682b042e70347b2e82405c2f7a35e28d027f0904b06f8212c6c", "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ARpjbZdFCoZIV9xMDXocU5R5nff" }
   }
 }
